@@ -11,7 +11,7 @@ const description = params.get("description");
 
 // Временное тестовое видео от Blender Foundation
 const testVideoUrl =
-    "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4";
+   "https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_h264.mov";
 
 const videoUrl = params.get("video") || testVideoUrl;
 
