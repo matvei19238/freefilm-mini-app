@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101018;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.app {
+    max-width: 700px;
+    margin: auto;
+    padding: 24px 18px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+.subtitle {
+    color: #999;
+    margin-top: 8px;
+}
+
+.movie-info {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.poster {
+    width: 105px;
+    height: 145px;
+    flex-shrink: 0;
+    background: #29243b;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 40px;
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.movie-info p {
+    color: #aaa;
+    line-height: 1.5;
+}
+
+.player-section {
+    margin-top: 20px;
+}
+
+.player {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #050508;
+    border: 1px solid #393044;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #aaa;
+    gap: 12px;
+}
+
+.play-icon {
+    width: 65px;
+    height: 65px;
+    background: #8b5cf6;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 25px;
+}
+
+.player-caption {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.status {
+    margin-top: 25px;
+    padding: 15px;
+    background: #211d30;
+    border-radius: 10px;
+    color: #c4b5fd;
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    background: #8b5cf6;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    opacity: 0.8;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #555;
+    font-size: 12px;
+}
+
+.player video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 15px;
+    background: black;
+}
